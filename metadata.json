@@ -1,0 +1,6 @@
+{
+  "name": "BIOSCAN",
+  "description": "Aplikasi mobile learning IPA interaktif untuk siswa kelas VII SMP tentang karakteristik dan klasifikasi makhluk hidup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
